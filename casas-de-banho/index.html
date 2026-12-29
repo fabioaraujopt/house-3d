@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Luz e matéria · Casas de banho</title>
+<meta name="description" content="Compara 24 propostas para duas casas de banho e escolhe as tuas favoritas.">
+<meta property="og:title" content="Luz e matéria · Casas de banho">
+<meta property="og:description" content="Que proposta escolherias para cada piso? Compara os ambientes e guarda os teus favoritos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:url" content="https://fabioaraujopt.github.io/house-3d/casas-de-banho/">
+<meta property="og:image" content="https://fabioaraujopt.github.io/house-3d/casas-de-banho/imagens/T78.jpg">
+<meta property="og:image:alt" content="Duche verde líquen em espinha, paredes claras e chão de carvalho.">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#252c1d;--olive:#414d32;--sub:#636757;--accent:#824c2e;--warm:#f6f4ec;--paper:#fffef9;--line:#cfcfc2;--wash:#e6e9dc;--ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--display:Georgia,"Times New Roman",serif;--gutter:clamp(16px,4vw,70px);--gap:clamp(26px,3vw,54px);--r:.929134}
+html{scroll-padding-top:12px;background:var(--warm);color:var(--ink);font:16px/1.5 var(--ui)}
+body,h1,h2,h3,p,figure,dl,dd{margin:0}
+body{padding:0 var(--gutter);-webkit-font-smoothing:antialiased}
+main,header,footer{max-width:1320px;margin:auto}
+a{color:inherit;text-underline-offset:.2em}
+button,a,summary,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,a.btn{font:500 14px/1.25 var(--ui);display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;background:transparent;color:inherit;border:0;padding:9px 12px;min-height:40px;border-radius:4px;text-decoration:none}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #995331;outline-offset:3px}
+svg{display:block;width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+.visually{position:absolute;height:1px;width:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.upper{font-size:11px;line-height:1.4;letter-spacing:.15em;font-weight:650;text-transform:uppercase;color:var(--sub)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:-.03em}
+h1{font-size:clamp(29px,3vw,44px)}
+h2{font-size:clamp(30px,3vw,40px)}
+h3{font-size:clamp(25px,2.2vw,33px);overflow-wrap:anywhere}
+header,nav,.mast,.row,.toolbar,.pairList,.compareNav,.filters,.cardfoot,.footlinks,.links,.dialogTools,.summary,.tag,.phrase{display:flex;align-items:center;gap:12px}
+header,.toolbar,.row,.compareNav,.cardfoot,.dialogTools,.summary{justify-content:space-between}
+header{padding:23px 0 22px;border-bottom:1px solid var(--line);gap:20px}
+.mast{gap:16px}
+.logo{width:44px;height:56px;color:var(--olive);stroke:none}
+.mast .upper{margin:0 0 3px 1px}
+nav a.btn,.soft{border:1px solid var(--line);font-size:14px}
+nav a.btn{border-color:transparent}
+nav .count{font-size:12px;background:var(--wash);padding:3px 7px;border-radius:99px;color:var(--olive)}
+.segment{display:inline-flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:7px;max-width:100%}
+.segment button{white-space:nowrap;min-height:36px;padding:8px 14px}
+button[aria-pressed=true]:not(.heart):not(.pair):not(.stageTag){background:var(--olive);color:var(--paper);border-color:var(--olive)}
+.toolbar{padding:19px 0 18px;flex-wrap:wrap}
+.toolbar .segment:first-child svg{width:21px;height:21px}
+#compare{max-width:min(100%,calc(var(--r) * clamp(464px,calc(100vh - 284px),824px) + 458px + var(--gap)));margin:0 auto}
+#compare.split{max-width:100%}
+.viewer{display:grid;grid-template-columns:minmax(0,min(calc(100% - var(--gap) - 370px),calc(var(--r)*clamp(464px,calc(100vh - 284px),824px)))) minmax(0,1fr);column-gap:var(--gap);align-items:start}
+.visual{min-width:0}
+.stage{position:relative;isolation:isolate;overflow:hidden;background:#d6d4c9;width:100%;aspect-ratio:var(--r);--pos:50%}
+.stage img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.photo{position:absolute;inset:0}
+#photoA{z-index:1;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.line{position:absolute;top:0;bottom:0;left:var(--pos);transform:translateX(-50%);width:2px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 3px #16241055}
+#handle{position:absolute;left:clamp(23px,var(--pos),calc(100% - 23px));top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;z-index:2;border-radius:50%;background:#fffef9f7;width:46px;height:46px;color:var(--olive);border:1px solid #fff;box-shadow:0 2px 20px #0002;pointer-events:none}
+#handle svg{width:25px;height:25px;stroke-width:1.8}
+#slider{position:absolute;z-index:3;inset:0;-webkit-appearance:none;appearance:none;height:100%;width:100%;margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+#slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:1px;height:100%}
+#slider::-moz-range-thumb{width:1px;height:100%;border:0}
+#slider:focus-visible~#handle{outline:3px solid var(--accent);outline-offset:3px}
+.stageTag{position:absolute;z-index:4;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:7px 12px;min-height:34px;background:#25321fe6;color:#fff;border-radius:3px;font-size:13px;font-weight:500;pointer-events:none;letter-spacing:.03em}
+.stageTag b{border-right:1px solid #ffffff73;padding-right:8px}
+#badgeB{left:auto;right:14px}
+.compareNav{gap:3px;margin-top:8px}
+.compareNav button{padding:9px 8px;font-size:14px}
+.compareNav .swap{color:var(--sub)}
+.caption{color:var(--sub);font-size:13px;text-align:center;padding:3px 0 4px}
+#compare:not(.slider) #slider,#compare:not(.slider) .line,#compare:not(.slider) #handle,.onlyA #photoB,.onlyA #badgeB,.onlyB #photoA,.onlyB #badgeA{display:none}
+#compare:not(.slider) #photoA{clip-path:none}
+.split .viewer{grid-template-columns:1fr}
+.split .stage{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:transparent;aspect-ratio:auto}
+.split .photo{position:static;aspect-ratio:var(--r)}
+.split #articles{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+.split .pairList{margin-top:22px}
+.suggestions{border-bottom:1px solid var(--line);padding-bottom:17px}
+.pairList{gap:6px;flex-wrap:wrap;margin-top:9px}
+.pair{font-size:13px;letter-spacing:.015em;font-variant-numeric:tabular-nums;padding:7px 10px;border:1px solid var(--line);min-height:36px}
+.pair[aria-pressed=true]{color:var(--olive);background:var(--wash);font-weight:650;border-color:#96a386}
+article{min-width:0;padding:19px 0 15px;border-bottom:1px solid var(--line)}
+.articleHead{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin-bottom:10px}
+.letter{font-family:var(--display);font-size:23px;display:inline-grid;place-items:center;background:var(--olive);color:var(--paper);width:38px;height:44px;border-radius:20px 20px 2px 2px;line-height:1}
+article .upper{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 3px;letter-spacing:.11em}
+article p{font-size:15px;line-height:1.55;color:#45493c;overflow-wrap:anywhere}
+.heart{width:40px;height:40px;padding:0;border-radius:50%;color:var(--olive)}
+.heart svg{width:21px;height:21px}
+.heart[aria-pressed=true] svg{fill:currentColor}
+.choice{font-size:11px;display:inline-flex;align-items:center;gap:4px;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;font-weight:650}
+.choice svg{width:13px;height:13px;fill:currentColor;stroke-width:.4}
+details{margin-top:6px}
+summary{display:flex;justify-content:space-between;font-size:14px;align-items:center;cursor:pointer;color:var(--olive);font-weight:600;min-height:38px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary svg{transition:transform .15s ease}
+details[open] summary svg{transform:rotate(180deg)}
+dl{display:grid;grid-template-columns:108px 1fr;font-size:14px;gap:7px 8px;padding:12px 0 16px}
+dt{color:var(--sub)}
+dd{overflow-wrap:anywhere}
+.spec{padding:12px 14px;border:1px solid #dbdbce;background:#fcfbf6;margin:0 0 8px;font-size:14px;overflow-wrap:anywhere}
+.spec strong{font-size:15px;font-weight:600;display:block;margin:2px 0}
+.spec .dim{color:var(--sub);font-size:13px}
+.links{gap:20px;flex-wrap:wrap;margin-top:8px;row-gap:0}
+.links a{display:inline-flex;align-items:center;gap:3px;color:var(--olive);font-size:14px;min-height:30px}
+.links svg{width:15px;height:15px}
+.watch{font-size:14px;margin:12px 0 6px}
+.watch strong{color:var(--accent)}
+#gallery{padding:38px 0 35px;margin-top:32px;border-top:1px solid var(--line)}
+.summary{align-items:flex-end;flex-wrap:wrap;gap:18px}
+.summary h2{margin-top:4px}
+.filters{gap:10px;flex-wrap:wrap}
+.filters .soft{min-height:44px}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px;margin-top:23px}
+.card{min-width:0}
+.cardView{aspect-ratio:var(--grid-r);position:relative;background:#e6e3da}
+button.thumb{padding:0;border-radius:0;height:100%;width:100%;overflow:hidden;display:block}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .35s ease}
+.card .heart{position:absolute;right:10px;top:10px;background:#fffef9ed;box-shadow:0 1px 5px #0001}
+.card .badge{position:absolute;left:10px;top:10px;background:var(--olive);color:var(--paper);min-width:34px;min-height:34px;border-radius:3px;display:grid;place-items:center;font-weight:600;font-size:14px;pointer-events:none}
+.cardfoot{margin-top:12px;gap:8px;align-items:flex-start}
+.cardfoot h3{font-size:clamp(22px,1.8vw,27px);margin-top:5px}
+.cardfoot .tag{font-size:12px;gap:8px;letter-spacing:.06em;flex-wrap:wrap;row-gap:2px}
+.pick{display:flex;flex-shrink:0;gap:4px}
+.pick button{border:1px solid #b6baab;min-height:37px;width:37px;font-size:15px;padding:6px 8px}
+.hint{font-size:14px;color:var(--sub);margin-top:12px;line-height:1.5}
+#empty{text-align:center;padding:25px 0;max-width:510px;margin:auto}
+#empty p{margin-bottom:20px}
+#empty button{background:var(--olive);color:var(--paper)}
+footer{border-top:1px solid var(--line);padding:19px 0 42px;color:var(--sub);font-size:13px}
+footer p{max-width:760px}
+.footlinks{justify-content:space-between}
+.footlinks a{flex-shrink:0}
+dialog{background:#24281f;color:var(--paper);border:none;margin:auto;padding:0;width:100%;max-width:100%;height:100%;height:100dvh;max-height:100%;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#20241c}
+.dialogTools{padding:10px 24px;flex-wrap:wrap;gap:8px}
+.dialogTools .row{gap:4px}
+#modalTitle{font-size:22px;margin:0;flex:1}
+.dialogTools button,.dialogTools a.btn{border:1px solid #ffffff45}
+#modalPic{overflow:auto;flex:1;display:grid;place-items:center;min-height:0;touch-action:pan-x pan-y pinch-zoom}
+#modalPic img{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+#modalPic.fitted{grid-template-rows:minmax(0,1fr);cursor:zoom-in}
+#modalPic:not(.fitted){display:block;cursor:zoom-out}
+#modalPic:not(.fitted) img{max-width:none;height:auto;margin:auto}
+#modalTip{font-size:13px;text-align:center;padding:9px;color:#ebeddf}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--olive);color:var(--paper);padding:11px 18px;border-radius:6px;font-size:14px;z-index:9;max-width:90vw;white-space:nowrap;box-shadow:0 3px 15px #101e1721;pointer-events:none}
+#toast:empty{display:none}
+#sample{text-align:center;padding:7px;color:var(--paper);background:var(--accent)}
+@media(hover:hover){
+ button:not([aria-pressed=true]):not(:disabled):hover,a.btn:hover{background:#e5e6da}
+ .thumb:hover img{transform:scale(1.025)}
+ .heart:hover{background:#e5e6da}
+ .links a:hover,summary:hover{text-decoration:underline}
+ dialog button:hover,dialog a.btn:hover{color:var(--ink)}
+}
+@media(min-width:1420px){article p{font-size:16px}.pair{padding-inline:11px}}
+@media(max-width:1110px){
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .segment button{padding-inline:11px}
+ .viewer{grid-template-columns:minmax(0,1.23fr) minmax(345px,1fr)}
+ .pair{padding-inline:7px}
+}
+@media(max-width:895px){
+ #compare{max-width:720px}
+ .viewer,.split #articles{grid-template-columns:1fr;gap:0}
+ .visual{max-width:min(100%,calc(76vh * var(--r)));width:100%;margin:auto}
+ .split .visual{max-width:100%}
+ .suggestions{margin-top:18px;padding:14px 0;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line)}
+ .suggestions .pairList{margin:0}
+ .toolbar{gap:9px}
+ .toolbar .segment{flex-grow:1}
+ .toolbar button{flex-grow:1;padding-inline:10px}
+ #grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 15px}
+ .cardfoot{flex-wrap:wrap}
+ .pick{width:100%}
+ .pick button{flex:1}
+ .pick button::before{content:'Usar em';font-size:12px}
+ .pick button[aria-pressed=true]::before{content:'Em'}
+}
+@media(max-width:690px){
+ header{padding:16px 0;gap:8px}
+ nav{gap:2px}
+ nav a.btn,nav button{gap:5px;font-size:13px;padding:7px 9px}
+ nav .word{display:none}
+ .mast{gap:9px}
+ .logo{width:32px;height:41px}
+ .mast .upper{font-size:9px;margin:0 0 2px;letter-spacing:.11em}
+ #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 13px}
+ .toolbar{padding:13px 0;gap:9px}
+ .toolbar .segment{flex:1 0 100%;width:100%}
+ .segment button{font-size:13px;gap:5px;padding:8px 7px}
+ .compareNav button{font-size:13px;gap:5px;min-height:40px}
+ .compareNav button svg{width:16px;height:16px}
+ .caption{font-size:13px}
+ .filters{gap:8px;width:100%}
+ .filters .segment{flex:1}
+ .filters .segment button{flex:1}
+ .filters button.soft{font-size:13px}
+ .suggestions{display:block;margin:15px 0 0}
+ .suggestions .pairList{margin-top:8px;gap:5px}
+ .pair{padding:7px 8px;min-height:36px}
+ .stageTag{left:10px;top:10px;font-size:12px;min-height:30px;padding:7px 9px}
+ #badgeB{right:10px}
+ .split .stage{gap:4px}
+ article{padding:16px 0 10px}
+ .articleHead{gap:10px}
+ .cardfoot{margin-top:9px;display:grid;grid-template-rows:1fr auto;flex:1;min-width:0}
+ .card{display:flex;flex-direction:column}
+ .cardfoot h3{font-size:21px}
+ .card .heart{top:7px;right:7px;width:35px;height:35px;min-height:35px}
+ .card .heart svg{width:18px;height:18px}
+ .card .badge{left:7px;top:7px;min-width:31px;min-height:31px}
+ .cardfoot .choice{font-size:9px;letter-spacing:.045em}
+ .pick button{min-height:38px;gap:5px;padding-inline:4px;font-size:14px}
+ .pick button::before{content:'Usar'}
+ .pick button[aria-pressed=true]::before{content:'Em'}
+ #gallery{padding:23px 0;margin-top:24px}
+ .summary{gap:15px}
+ .footlinks{align-items:flex-start;flex-wrap:wrap}
+ .dialogTools{padding:11px 12px}
+ #modalTitle{flex:1 0 100%;font-size:20px}
+ .dialogTools .row{width:100%;gap:5px}
+ .dialogTools button,.dialogTools a.btn{flex:1;font-size:13px;white-space:nowrap;padding-inline:6px}
+ #modalTip{font-size:12px}
+}
+@media(max-width:440px){
+ .toolbar .segment:last-child svg{display:none}
+ .pair{font-size:12px;flex:1;min-width:max-content;padding-inline:6px}
+ nav a.btn svg{display:none}
+ .filters{display:grid;grid-template-columns:1fr 1fr}
+ .filters .segment{grid-column:1/-1}
+ .filters .soft:only-of-type{grid-column:1/-1}
+ .dialogTools .row a.btn svg{display:none}
+}
+@media(max-width:368px){
+ :root{--gutter:11px}
+ h1{font-size:24px}
+ .logo{display:none}
+ .segment button{font-size:12px;padding-inline:5px}
+ .compareNav button{padding-inline:4px}
+ nav a.btn{padding-inline:5px}
+ .pick button::before,.pick button[aria-pressed=true]::before{content:none}
+ .dialogTools button svg,.dialogTools a.btn svg{display:none}
+ .dialogTools .row #closeZoom svg{display:block}
+ .dialogTools .row #closeZoom span{display:none}
+}
+.floorMemo{display:flex;gap:12px;align-items:center;margin-top:8px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;color:#44483b}
+.floorMemo svg{width:26px;height:26px;color:#8f6142}
+.floorMemo strong{font-weight:600;display:block;font-size:14px}
+.floorMemo .scope{display:block;color:var(--sub);font-size:13px;margin-top:2px}
+.nightMark{display:inline-flex;align-items:center;gap:3px;color:var(--olive);font-size:11px;text-transform:none;letter-spacing:0;font-weight:500}
+.nightMark svg{width:13px;height:13px}
+.tabsExtra{display:flex;justify-content:center;align-items:center;margin-top:8px;gap:6px;max-width:100%}
+.tabsExtra button{font-size:13px;border:1px solid var(--line);min-height:36px;padding:7px 12px}
+.btnDetail{padding:7px 0;font-size:14px;color:var(--olive);font-weight:550;min-height:38px;text-decoration:underline;text-underline-offset:4px}
+.btnDetail svg{width:16px;height:16px}
+#zoomNight,#zoomExtra{border-color:#b6c992;color:#eff8d7}
+#zoomNight:hover,#zoomExtra:hover{color:var(--ink)}
+#toolbarBottom{position:sticky;bottom:8px;background:var(--paper);border:1px solid var(--line);padding:8px 10px 8px 17px;border-radius:6px;z-index:5;margin:20px auto 0;width:fit-content;box-shadow:0 4px 26px #2821160d;display:flex;align-items:center;gap:22px}
+#toolbarBottom button{background:var(--olive);color:var(--paper)}
+#toolbarBottom .toPick{display:flex;gap:6px;font-size:14px;align-items:center}
+#toolbarBottom b{display:inline-grid;place-items:center;width:22px;height:26px;font-size:14px;background:var(--wash);border-radius:11px 11px 2px 2px;color:var(--olive)}
+#storageHint{text-align:center}
+@media(min-width:896px){.visual{position:sticky;top:16px}.split .visual{position:static}}
+@media(max-width:690px){.dialogTools .row{flex-wrap:wrap}
+ #toolbarBottom{gap:15px;margin-top:13px}
+ #toolbarBottom button{font-size:13px}
+ #zoomNight:not([hidden]),#zoomExtra:not([hidden]){flex:1 0 47%;min-height:33px}
+ .dialogTools .row:has(#zoomNight[hidden]) #zoomExtra:not([hidden]),.dialogTools .row:has(#zoomExtra[hidden]) #zoomNight:not([hidden]){flex-basis:100%}
+ .tabsExtra{flex-wrap:wrap}
+ .tabsExtra button{padding-inline:10px}
+ .tabsExtra svg{width:14px;height:14px}
+ .floorMemo{gap:9px}
+ .floorMemo strong,.floorMemo .scope{font-size:13px}
+ .floorMemo svg{display:none}
+}
+@media(max-width:369px){#toolbarBottom{gap:11px;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#opinion{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:16px;padding:12px 15px;border-radius:6px;background:var(--wash);color:var(--olive);font-size:14px}
+#opinion p{flex:1 1 270px;margin:0}
+#opinion button{background:var(--olive);color:var(--paper);font-weight:600;min-height:40px;padding:8px 15px}
+#opinion textarea{width:100%;font:inherit;min-height:92px;padding:10px;border:1px solid var(--line);border-radius:4px;resize:vertical}
+@media(max-width:540px){#opinion button{width:100%}}
+</style>
+</head>
+<body>
+<div id="sample" hidden>Ensaio de interface com imagens provisórias</div>
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0">
+<defs>
+ <symbol id="i-night" viewBox="0 0 24 24"><path d="M20.9 14.8A9.3 9.3 0 0 1 9.2 3.1a9.3 9.3 0 1 0 11.7 11.7Z"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></symbol>
+ <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21 3.8 13A5.9 5.9 0 0 1 12 4.7 5.9 5.9 0 0 1 20.2 13Z"/></symbol>
+ <symbol id="i-compare" viewBox="0 0 24 24"><path d="M9 8 5 12l4 4m6-8 4 4-4 4M12 2v20"/></symbol>
+ <symbol id="i-split" viewBox="0 0 24 24"><path d="M2 4h8v16H2zM14 4h8v16h-8z"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+ <symbol id="i-T" viewBox="0 0 24 24"><path d="m3 9 9-6 9 6v11H3zM3 13h18"/><path fill="currentColor" d="M3 13h18v7H3z"/></symbol>
+ <symbol id="i-S" viewBox="0 0 24 24"><path d="m3 9 9-6 9 6v11H3zM3 13h18"/><path fill="currentColor" d="m3 9 9-6 9 6v4H3z"/></symbol>
+ <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 7h17l-4-4M21 17H4l4 4"/></symbol>
+ <symbol id="i-amplify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6M7.5 10.5h6M10.5 7.5v6"/></symbol>
+ <symbol id="i-tab" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4 9 15M9 5H4v15h15v-5"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1C13.7 8.3 15.7 10.3 23 12 15.7 13.7 13.7 15.7 12 23 10.3 15.7 8.3 13.7 1 12 8.3 10.3 10.3 8.3 12 1Z"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs>
+</svg>
+<header id="top">
+ <div class="mast">
+  <svg class="logo" viewBox="0 0 44 56" aria-hidden="true"><path fill="currentColor" d="M0 56V22a22 22 0 0 1 21-22v56z"/><path stroke-width="1.5" d="M24 1a21 21 0 0 1 19 21v33H24zM24 7c7 1 13 7 13 15v33M24 13c4 1 7 5 7 9v33" stroke="currentColor"/></svg>
+  <div><p class="upper">Casas de banho</p><h1>Luz e matéria</h1></div>
+ </div>
+ <nav aria-label="Navegação">
+  <a class="btn" href="#gallery" id="browse"><svg aria-hidden="true"><use href="#i-grid"/></svg>Cenários</a>
+  <button class="soft" id="saved" aria-label="Ver os meus favoritos"><svg aria-hidden="true"><use href="#i-heart"/></svg><span class="word">Favoritos</span><span class="count" id="total">0</span></button>
+ </nav>
+</header>
+<main>
+ <section id="compare" class="slider" aria-label="Comparar propostas">
+  <div class="toolbar">
+   <div class="segment floors" role="group" aria-label="Casa de banho">
+    <button data-floor="T"><svg aria-hidden="true"><use href="#i-T"/></svg>Rés do chão</button>
+    <button data-floor="S"><svg aria-hidden="true"><use href="#i-S"/></svg>Piso superior</button>
+   </div>
+   <div class="segment modes" role="group" aria-label="Modo de comparação">
+    <button data-mode="slider" aria-pressed="true"><svg aria-hidden="true"><use href="#i-compare"/></svg>Antes / depois</button>
+    <button data-mode="split" aria-pressed="false"><svg aria-hidden="true"><use href="#i-split"/></svg>Lado a lado</button>
+    <button data-mode="onlyA" aria-pressed="false">Só A</button>
+    <button data-mode="onlyB" aria-pressed="false">Só B</button>
+   </div>
+  </div>
+  <div class="viewer">
+   <figure class="visual">
+    <div id="stage" class="stage">
+     <div class="photo" id="photoA"><img id="imageA" alt=""></div>
+     <div class="photo" id="photoB"><img id="imageB" alt=""></div>
+     <span id="badgeA" class="stageTag"></span><span id="badgeB" class="stageTag"></span>
+     <input id="slider" type="range" min="0" max="100" step="1" value="50" aria-label="Desliza para mostrar mais ou menos da proposta A" aria-describedby="hint">
+     <span class="line" aria-hidden="true"></span>
+     <span id="handle" aria-hidden="true"><svg><use href="#i-compare"/></svg></span>
+    </div>
+    <div class="compareNav">
+     <button id="enlargeA" data-zoom="A"><svg aria-hidden="true"><use href="#i-amplify"/></svg>Ampliar A</button>
+     <button class="swap" id="switch"><svg aria-hidden="true"><use href="#i-swap"/></svg>Trocar A/B</button>
+     <button id="enlargeB" data-zoom="B"><svg aria-hidden="true"><use href="#i-amplify"/></svg>Ampliar B</button>
+    </div>
+    <div class="tabsExtra" id="tabsExtra" role="group" aria-label="Luz e ângulo da comparação" hidden>
+     <button id="whole">Vista geral</button>
+     <button id="nightView" hidden><svg aria-hidden="true"><use href="#i-night"/></svg>Noite</button>
+     <button id="detail">Pormenor</button>
+    </div>
+    <figcaption class="caption" id="hint"></figcaption>
+   </figure>
+   <div class="notes">
+    <div class="suggestions">
+     <h2 class="upper" style="font-family:var(--ui)">Pares sugeridos</h2>
+     <div id="pairs" class="pairList"></div>
+    </div>
+    <div class="floorMemo" id="floorMemo">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M2 2h24v24H2zM2 10h24M2 18h24M10 2v8m8 0v8M9 18v8"/></svg>
+      <p><strong>Tarkett Royal Oak Brushed Beige · 281032044</strong><span class="scope">As 24 propostas mantêm o vinílico original da casa fora das bases de duche.</span></p>
+    </div>
+    <div id="articles"></div>
+   </div>
+  </div>
+ </section>
+ <section id="gallery" aria-labelledby="galleryTitle">
+  <div class="summary">
+   <div><p class="upper" id="galleryCount"></p><h2 id="galleryTitle">Escolhe o teu par</h2></div>
+   <div class="filters">
+    <div class="segment" role="group" aria-label="Filtrar por piso">
+     <button data-floor="T">Rés do chão</button>
+     <button data-floor="S">Piso superior</button>
+    </div>
+    <button id="curated" class="soft" aria-pressed="false" hidden><svg aria-hidden="true" style="fill:currentColor"><use href="#i-star"/></svg>Preferenciais</button>
+    <button id="mine" class="soft" aria-pressed="false"><svg aria-hidden="true"><use href="#i-heart"/></svg>Favoritos</button>
+   </div>
+  </div>
+  <p class="hint" id="gridHint">Escolhe A ou B em cada imagem para atualizar a comparação. Toca na imagem para a ampliar.</p>
+  <div id="opinion" hidden>
+    <p>Quais escolherias? Copia os favoritos dos dois pisos e envia a tua seleção por mensagem.</p>
+    <button id="copyChoices" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></svg>Copiar favoritos</button>
+    <textarea id="copyFallback" aria-label="Seleção para copiar" readonly hidden></textarea>
+  </div>
+  <div id="grid"></div>
+  <div id="empty" hidden><p></p><button id="reset">Ver todas as propostas deste piso</button></div>
+  <div id="toolbarBottom">
+   <span class="toPick"><b>A</b><span id="pickA"></span></span><span class="toPick"><b>B</b><span id="pickB"></span></span>
+   <button id="go">↑ Comparar</button>
+  </div>
+  <p class="hint" id="storageHint">Os favoritos ficam só neste navegador. Usa o coração para escolheres e copia a lista para a partilhares.</p>
+ </section>
+</main>
+<footer><div class="footlinks"><p>As imagens são simulações. Confirma cor, textura e brilho com amostras à luz da casa. As fichas e os catálogos abrem online.</p><a href="#top">Voltar ao início ↑</a></div></footer>
+<dialog id="zoom" aria-labelledby="modalTitle">
+ <div class="dialogTools">
+  <h2 id="modalTitle"></h2>
+  <div class="row">
+   <button id="zoomNight" hidden>Ver à noite</button>
+   <button id="zoomExtra" hidden>Ver pormenor</button>
+   <button id="scale">Ampliar</button>
+   <a class="btn" href="#" id="openJpg" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-tab"/></svg>Abrir JPG</a>
+   <a class="btn" href="#" id="saveJpg" download="imagem.jpg"><svg aria-hidden="true"><use href="#i-save"/></svg>Guardar</a>
+   <button id="closeZoom" aria-label="Fechar imagem"><svg aria-hidden="true"><use href="#i-close"/></svg><span>Fechar</span></button>
+  </div>
+ </div>
+ <div id="modalPic" class="fitted" tabindex="0"><img alt="" id="original"></div>
+ <p id="modalTip"></p>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Ativa o JavaScript no navegador para ver e comparar as propostas.</noscript>
+<script type="application/json" id="payload">{"items":[{"name":"Líquen vertical","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Peça ao alto, juntas alinhadas","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"A janela fica à direita de quem entra. As juntas verticais acompanham as ombreiras e deixam o verde, muito suave, fazer o resto. O carvalho aquece o primeiro plano.","watch":"Marcar os cortes nas duas ombreiras antes de começar. A junta deve ficar próxima da cor seca da peça.","floor":"Vinílico Tarkett da casa fora do duche","id":"T73","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T73-detalhe.jpg"},"night":{"w":1024,"h":1102,"src":"imagens/T73-noite.jpg"},"src":"imagens/T73.jpg"},{"name":"Tijolo a meia peça","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Horizontal com desfasamento de 50%","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"A meia peça introduz um ritmo familiar. Vejo mais o desenho da junta e menos a superfície verde do que em T73. Funciona bem com gavetas completamente lisas.","watch":"Pedir confirmação do desfasamento admitido. Se as peças tiverem curvatura, experimentar um terço em vez de metade.","floor":"Vinílico Tarkett da casa fora do duche","id":"T74","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T74-detalhe.jpg"},"src":"imagens/T74.jpg"},{"name":"Fiadas alinhadas","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Horizontal, juntas alinhadas","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"As linhas acompanham a prateleira e o peitoril. A composição é mais serena do que em T74. É a minha segunda escolha em baixo para quem prefere um desenho discreto.","watch":"Ensaiar a primeira fiada a partir do peitoril. Uma tira muito estreita debaixo da janela seria muito visível.","floor":"Vinílico Tarkett da casa fora do duche","id":"T75","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T75-detalhe.jpg"},"src":"imagens/T75.jpg"},{"name":"Vertical desencontrado","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Peça ao alto, meia peça de avanço","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"O olhar continua a subir, mas as juntas de topo alternadas quebram a grelha. É uma boa opção se gostares da vertical de T73 e a achares demasiado regular.","watch":"Há mais encontros diferentes com a janela. Pede ao assentador o desenho dos remates e valida o desfasamento.","floor":"Vinílico Tarkett da casa fora do duche","id":"T76","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T76-detalhe.jpg"},"src":"imagens/T76.jpg"},{"name":"Diagonal a 45°","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Fiadas paralelas em diagonal","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"É o gesto da tua referência da diagonal, traduzido em mate. As linhas atravessam o fundo e fazem a parede parecer mais ativa. Deixaria os dois lados lisos.","watch":"A diagonal não garante amplitude. Exige cortes triangulares no vão e nos cantos. Orçamentar esses cortes à parte.","floor":"Vinílico Tarkett da casa fora do duche","id":"T77","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T77-detalhe.jpg"},"night":{"w":1024,"h":1102,"src":"imagens/T77-noite.jpg"},"src":"imagens/T77.jpg"},{"name":"Espinha contínua","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Espinha a 90°, eixo vertical","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"As peças encaixam em ângulo reto e formam uma sequência de V. É a opção mais trabalhada que ainda escolheria para as visitas. O tom claro mantém o desenho em segundo plano.","watch":"Montar uma amostra com dois V completos. Centrar primeiro no pano visível a partir da porta e conferir os cortes ao lado da janela.","floor":"Vinílico Tarkett da casa fora do duche","id":"T78","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T78-detalhe.jpg"},"night":{"w":1024,"h":1102,"src":"imagens/T78-noite.jpg"},"src":"imagens/T78.jpg"},{"name":"Quadrícula de sálvia","family":"Cor e contraste","base":"Sense White","accent":"Chroma Sage Green","layout":"Quadrado de 13 cm, junta contínua","vanity":"Carvalho, ripa vertical","mirror":"Espelho ovalado e aplique","metal":"Inox escovado","note":"É a leitura mais próxima da fotografia dos quadrados verdes. O Sage é mais fechado, por isso limitei a cor ao fundo e clareei os lados. As louças continuam brancas.","watch":"A malha e as frentes caneladas competem entre si. Se ao vivo ficar demasiado denso, pedir a frente lisa de T73.","floor":"Vinílico Tarkett da casa fora do duche","id":"T79","refs":[{"name":"Chroma Sage Green","brand":"Aleluia","code":"C1314","finish":"mate","w":13,"h":13,"url":"https://aleluia.pt/product/chroma-sage-green-13x13/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense White","brand":"Love Tiles","code":"B635.0180.001","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7920","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T79-detalhe.jpg"},"night":{"w":1024,"h":1102,"src":"imagens/T79-noite.jpg"},"src":"imagens/T79.jpg"},{"name":"O canto verde","family":"Cor e contraste","base":"Sense White","accent":"Chroma Lichen Green","layout":"Vertical em L, do fundo até ao vidro","vanity":"Nogueira lisa","mirror":"Armário espelhado com luz frontal","metal":"Inox escovado","note":"A cor dobra para a esquerda, no lado da sanita, e marca a profundidade do duche. A nogueira e o pavimento da casa tornam esta versão mais quente e envolvente.","watch":"O retorno aproxima a cor de quem entra. Se a luz for escassa, ficaria só com o fundo de T73.","floor":"Vinílico Tarkett da casa fora do duche","id":"T80","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense White","brand":"Love Tiles","code":"B635.0180.001","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7920","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T80-detalhe.jpg"},"src":"imagens/T80.jpg"},{"name":"Blocos de três","family":"Líquen · sete paginações","base":"Sense Beige","accent":"Chroma Lichen Green","layout":"Três peças alternadas por quadrado","vanity":"Prateleira de carvalho","mirror":"Espelho ovalado e aplique","metal":"Níquel acetinado","note":"Cada bloco muda um quarto de volta. O padrão entrançado lê-se de perto. Mantive a zona do lavatório aberta, com uma única prateleira de madeira para toalhas de visita.","watch":"Com junta de 2 mm, três larguras e duas juntas dão 26,2 cm. Confirmar o calibre real do lote antes de aprovar a malha.","floor":"Vinílico Tarkett da casa fora do duche","id":"T81","refs":[{"name":"Chroma Lichen Green","brand":"Aleluia","code":"C0813","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-lichen-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T81-detalhe.jpg"},"src":"imagens/T81.jpg"},{"name":"Azul de neblina","family":"Cor e contraste","base":"Legacy White","accent":"Chroma Blue Pearl","layout":"Azul-pérola vertical no fundo","vanity":"Nogueira lisa","mirror":"Espelho de cantos curvos e aplique","metal":"Inox escovado","note":"Uma alternativa ao verde com a mesma suavidade. O azul acinzentado faz sobressair a nogueira. Os metais em inox mantêm a paleta contida.","watch":"Comparar o azul com o verde no local ao fim da tarde. A luz quente pode apagar o azul ou torná-lo ligeiramente esverdeado.","floor":"Vinílico Tarkett da casa fora do duche","id":"T82","refs":[{"name":"Chroma Blue Pearl","brand":"Aleluia","code":"C0815","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-blue-pearl-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Legacy White","brand":"Love Tiles","code":"B678.0079.001","finish":"mate","w":100,"h":100,"url":"https://lovetiles.com/pt/produtos/legacy?p=8739","page":32,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=32"}],"w":1024,"h":1102,"extra":{"w":785,"h":1171,"zone":"duche","src":"imagens/T82-detalhe.jpg"},"src":"imagens/T82.jpg"},{"name":"Argila suave","family":"Cor e contraste","base":"Sense White","accent":"Chroma Blush","layout":"Blush na horizontal, junta alinhada","vanity":"Prateleira de carvalho","mirror":"Armário espelhado com luz frontal","metal":"Níquel acetinado","note":"A cor lembra barro claro. Deixei o resto em marfim, carvalho e metal acetinado. É a mais quente e pessoal das propostas de baixo.","watch":"O tom rosado é o que mais varia com a iluminação quente. Para uma escolha mais consensual, prefiro o verde claro.","floor":"Vinílico Tarkett da casa fora do duche","id":"T83","refs":[{"name":"Chroma Blush","brand":"Aleluia","code":"C0811","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-blush-8x26/","page":151,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=151"},{"name":"Sense White","brand":"Love Tiles","code":"B635.0180.001","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7920","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"src":"imagens/T83.jpg"},{"name":"Verde ao espelho","family":"Cor e contraste","base":"Sense Beige","accent":"Chroma Sage Green","layout":"Parede do móvel, do vidro à entrada","vanity":"Carvalho liso","mirror":"Espelho ovalado e aplique","metal":"Bronze escovado","note":"Inverte a composição. O fundo do duche devolve luz e o verde fica junto ao espelho e à sanita. É a alternativa para quem quer ver a cor logo à entrada.","watch":"O Sage ocupa agora uma superfície maior e pode influenciar a cor refletida no rosto. Testar com luz frontal.","floor":"Vinílico Tarkett da casa fora do duche","id":"T84","refs":[{"name":"Chroma Sage Green","brand":"Aleluia","code":"C0814","finish":"mate","w":26.2,"h":8.6,"url":"https://aleluia.pt/product/chroma-sage-green-8x26/","page":153,"link":"https://aleluia.pt/downloads/Cat-ALELUIA-2025.pdf#page=153"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1024,"h":1102,"src":"imagens/T84.jpg"},{"name":"Channel ao espelho","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Painel horizontal de 1,16 m","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"A largura do painel coincide com o móvel. Os filetes continuam a linha das gavetas e ficam contidos entre duas zonas lisas. É a minha escolha se quiseres mesmo o Channel.","watch":"A peça tem 1 m de comprimento. Desenhar juntas verticais equilibradas e evitar uma única tira lateral de 16 cm.","floor":"Vinílico Tarkett da casa fora do duche","id":"S73","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S73-detalhe.jpg"},"night":{"w":1232,"h":980,"src":"imagens/S73-noite.jpg"},"src":"imagens/S73.jpg"},{"name":"Channel ao alto","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Mesmo painel, rotação de 90°","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"Com o mesmo espelho, a vertical enquadra a zona do rosto e interrompe as linhas das gavetas. O teto mais baixo fica mais evidente onde as riscas terminam.","watch":"Rotação em estudo. Confirmar a orientação com a Love e verificar como coincidem os filetes na junta entre duas peças.","floor":"Vinílico Tarkett da casa fora do duche","id":"S74","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S74-detalhe.jpg"},"src":"imagens/S74.jpg"},{"name":"Carvalho canelado","family":"Madeira e relevo","base":"Sense Beige","accent":"Sense Beige","layout":"Ripas verticais nas duas gavetas","vanity":"Carvalho, ripa vertical","mirror":"Armário espelhado com luz frontal","metal":"Níquel acetinado","note":"Escolheria esta para todos os dias. A textura percebe-se com a mão e com a luz lateral. As paredes ficam tranquilas. Duas gavetas e um armário espelhado escondem a rotina.","watch":"Pedir frente substituível, ranhura suave e acabamento próprio para humidade. Experimentar limpar a amostra e testar a abertura das portas do espelho.","floor":"Vinílico Tarkett da casa fora do duche","id":"S75","refs":[{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S75-detalhe.jpg"},"night":{"w":1232,"h":980,"src":"imagens/S75-noite.jpg"},"src":"imagens/S75.jpg"},{"name":"Carvalho em fiadas","family":"Madeira e relevo","base":"Sense Beige","accent":"Sense Beige","layout":"Ripas horizontais nas duas gavetas","vanity":"Carvalho, ripa horizontal","mirror":"Armário espelhado com luz frontal","metal":"Níquel acetinado","note":"O ripado segue o comprimento do móvel e sublinha a abertura central. É a forma mais direta de teres as linhas horizontais que gostas sem repetir o desenho no duche.","watch":"As arestas horizontais retêm mais pó e gotas. Pediria um sulco pouco profundo e com o fundo arredondado.","floor":"Vinílico Tarkett da casa fora do duche","id":"S76","refs":[{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S76-detalhe.jpg"},"night":{"w":1232,"h":980,"src":"imagens/S76-noite.jpg"},"src":"imagens/S76.jpg"},{"name":"Coluna de linho","family":"Madeira e relevo","base":"Spotlight Cream","accent":"Spotlight Trail Cream","layout":"Relevo vertical na zona da sanita","vanity":"Nogueira lisa","mirror":"Espelho ovalado e aplique","metal":"Inox escovado","note":"A faixa vai do chão ao teto, com 83 cm de largura. A luz rasante desenha o relevo da mesma família de cor. A nogueira dá contraste ao conjunto.","watch":"Na placa de descarga, prever um apoio plano para que a moldura assente sem folgas. Confirmar a rotação do relevo.","floor":"Vinílico Tarkett da casa fora do duche","id":"S77","refs":[{"name":"Spotlight Trail Cream","brand":"Love Tiles","code":"B635.0200.031","finish":"mate com relevo","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/spotlight?p=8656","page":23,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=23"},{"name":"Spotlight Cream","brand":"Love Tiles","code":"B678.0070.031","finish":"mate","w":120,"h":45,"url":"https://lovetiles.com/pt/produtos/spotlight?p=8636","page":22,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=22"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S77-detalhe.jpg"},"src":"imagens/S77.jpg"},{"name":"Relevo mineral","family":"Madeira e relevo","base":"Nest Beige","accent":"Comfy Nest Beige","layout":"Canelado bege no fundo do duche","vanity":"Carvalho liso","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"Retoma a textura das tuas referências mais claras. A superfície reage à luz da janela e o carvalho mantém a cor contínua, sem precisar de veios ou metais escuros.","watch":"O relevo apanha salpicos. Testar a limpeza do Comfy com água da casa e confirmar a sua colocação ao alto.","floor":"Vinílico Tarkett da casa fora do duche","id":"S78","refs":[{"name":"Comfy Nest Beige","brand":"Love Tiles","code":"","finish":"mate com relevo","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/nest?p=4779","page":86,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=86"},{"name":"Nest Beige","brand":"Love Tiles","code":"","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/nest?p=4774","page":85,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=85"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S78-detalhe.jpg"},"src":"imagens/S78.jpg"},{"name":"Horizonte","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Faixas só na parede da janela","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"O Channel sublinha o peitoril e o comprimento do fundo. A janela corta várias fiadas e o espelho devolve parte delas. É a melhor das três versões com faixas no duche.","watch":"Ver a amostra refletida antes de encomendar. Coordenar a altura das faixas com a prateleira e verificar o remate sob o teto inclinado.","floor":"Vinílico Tarkett da casa fora do duche","id":"S79","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":911,"h":1050,"zone":"duche","src":"imagens/S79-detalhe.jpg"},"src":"imagens/S79.jpg"},{"name":"A volta em L","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Fundo e lado da misturadora","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"As linhas chegam à parede da torneira e dão ao duche uma identidade própria. A parede do lado do bidé fica lisa, o que alivia a vista desde a porta.","watch":"A junta a virar o canto tem de ficar à mesma cota. Há mais cortes junto aos comandos e ao limite do resguardo.","floor":"Vinílico Tarkett da casa fora do duche","id":"S80","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":911,"h":1050,"zone":"duche","src":"imagens/S80-detalhe.jpg"},"src":"imagens/S80.jpg"},{"name":"Três planos em U","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Fundo e dois retornos até ao vidro","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"A sensação de envolvimento é maior dentro do duche. Da entrada vejo demasiadas linhas, porque a janela, o vidro e o reflexo somam interrupções. É a que eliminaria primeiro.","watch":"Pede três alçados contíguos antes de aprovar. A continuidade nos dois cantos exige uma marcação cuidada.","floor":"Vinílico Tarkett da casa fora do duche","id":"S81","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":911,"h":1050,"zone":"duche","src":"imagens/S81-detalhe.jpg"},"src":"imagens/S81.jpg"},{"name":"Parede contínua","family":"Sense Channel","base":"Sense Beige","accent":"Sense Channel Beige","layout":"Faixas do vidro à parede de entrada","vanity":"Laca de tom linho","mirror":"Espelho de cantos curvos e aplique","metal":"Níquel acetinado","note":"O desenho une o móvel e a sanita numa largura de 2,13 m. O duche fica calmo, mas os filetes chegam à zona de menor altura da sala e contornam a placa.","watch":"O campo maior pede recortes em redor da descarga, da bica e dos comandos. A versão curta S73 parece-me mais proporcionada.","floor":"Vinílico Tarkett da casa fora do duche","id":"S82","refs":[{"name":"Sense Channel Beige","brand":"Love Tiles","code":"B663.0156.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7939","page":78,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=78"},{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"extra":{"w":1163,"h":972,"zone":"pormenor","src":"imagens/S82-detalhe.jpg"},"src":"imagens/S82.jpg"},{"name":"Nogueira estriada","family":"Madeira e relevo","base":"Legacy White","accent":"Legacy White","layout":"Parede mate e frente escura vertical","vanity":"Nogueira canelada","mirror":"Espelho ovalado e aplique","metal":"Bronze escovado","note":"Com fundo muito claro, a nogueira cria uma ligação à cozinha. O contraste fica na parte baixa do móvel, longe da luz da janela e da zona de duche.","watch":"É uma frente mais escura e de desenho marcado. Ver uma amostra de tamanho real junto ao chão e conferir a arrumação necessária.","floor":"Vinílico Tarkett da casa fora do duche","id":"S83","refs":[{"name":"Legacy White","brand":"Love Tiles","code":"B678.0079.001","finish":"mate","w":100,"h":100,"url":"https://lovetiles.com/pt/produtos/legacy?p=8739","page":32,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=32"}],"w":1232,"h":980,"src":"imagens/S83.jpg"},{"name":"Banho de areia","family":"Base lisa","base":"Sense Beige","accent":"Sense Beige","layout":"Cerâmica lisa e pavimento da casa","vanity":"Carvalho liso","mirror":"Armário espelhado com luz frontal","metal":"Inox escovado","note":"A proposta de controlo. O tom quente do chão continua no móvel liso. O armário ao espelho e as gavetas dão arrumação diária sem acrescentar padrão.","watch":"Validar o sistema de pavimento e os remates para esta divisão. Comparar lado a lado o tom do carvalho do móvel e o do piso.","floor":"Vinílico Tarkett da casa fora do duche","id":"S84","refs":[{"name":"Sense Beige","brand":"Love Tiles","code":"B635.0180.002","finish":"mate","w":100,"h":35,"url":"https://lovetiles.com/pt/produtos/sense?p=7921","page":77,"link":"https://pavilectrica.pt/wp-content/uploads/2025/08/Catalogo-Geral-Love-Tiles-2025.pdf.pdf#page=77"}],"w":1232,"h":980,"src":"imagens/S84.jpg"}],"config":{"preferenciais":["T73","S75"],"inicio":{"T":["T77","T78"],"S":["S73","S75"]},"pares":[["T77","T78"],["T73","T78"],["T73","T74"],["T74","T75"],["S73","S75"],["S73","S74"],["S75","S76"],["S79","S81"],["S73","S82"]]},"draft":false}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const all=s=>Array.from(document.querySelectorAll(s));
+const {items,config,draft}=JSON.parse($('payload').textContent);
+$('payload').remove();
+$('sample').hidden=!draft;
+const db=new Map(items.map(item=>[item.id,item]));
+const favKey='luz-materia-favoritos-v1'+(draft?'-ensaio':'');
+const preferred=new Set(config.preferenciais);
+const pairs={T:config.inicio.T.slice(),S:config.inicio.S.slice()};
+const floors={T:'Rés do chão',S:'Piso superior'};
+const hint={slider:'Arrasta a linha ou usa as setas para comparar as duas propostas.',split:'As duas propostas para a mesma casa de banho.',onlyA:'Proposta A em destaque.',onlyB:'Proposta B em destaque.'};
+let floor='T',mode='slider',filter='all',timer,extra=false,night=false;
+const detailLabel=r=>r.extra.zone==='duche'?'Duche':'Lavatório';
+const matching=(a,b)=>a.extra&&b.extra&&a.extra.zone===b.extra.zone&&Math.abs(a.extra.w/a.extra.h-b.extra.w/b.extra.h)<.002;
+const picture=r=>extra&&r.extra?r.extra:night&&r.night?r.night:r;
+let favorites=new Set();
+function warn(){ $('storageHint').textContent='O navegador só permite guardar favoritos nesta sessão.'; }
+try{favorites=new Set(JSON.parse(localStorage.getItem(favKey)||'[]').filter(i=>db.has(i)))}catch{warn()}
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const icon=n=>'<svg aria-hidden="true"><use href="#i-'+n+'"/></svg>';
+const btnState=(el,on)=>el.setAttribute('aria-pressed',String(on));
+const label=r=>r.id+' · '+r.name;
+const url=r=>new URL(r.src,document.baseURI).href;
+const choice=id=>preferred.has(id)?'<span class="choice">'+icon('star')+'Preferencial</span>':'';
+const heart=id=>'<button class="heart" data-fav="'+id+'" aria-pressed="'+favorites.has(id)+'" aria-label="Favorito '+id+'">'+icon('heart')+'</button>';
+function notify(msg){
+ clearTimeout(timer);
+ $('toast').textContent=msg;
+ timer=setTimeout(()=>$('toast').textContent='',1700);
+}
+function toggleFav(id){
+ if(favorites.has(id))favorites.delete(id);else favorites.add(id);
+ try{localStorage.setItem(favKey,JSON.stringify([...favorites]))}catch{warn()}
+ all('[data-fav="'+id+'"]').forEach(el=>btnState(el,favorites.has(id)));
+ $('total').textContent=favorites.size;
+ $('opinion').hidden=!favorites.size; $('copyFallback').hidden=true;
+ if(filter==='mine')grid();
+ notify(id+(favorites.has(id)?' nos favoritos':' retirado dos favoritos'));
+}
+function reference(r){
+ const fmt=v=>String(v).replace('.',',');
+ const spec=[r.code||'',r.w&&r.h?fmt(r.w)+' × '+fmt(r.h)+' cm':'',r.finish].filter(Boolean).map(esc).join(' · ');
+ return '<div class="spec"><div class="upper">'+esc(r.brand)+'</div><strong>'+esc(r.name)+'</strong><div class="dim">'+spec+'</div><div class="links"><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Produto '+icon('tab')+'</a><a href="'+esc(r.link)+'" target="_blank" rel="noopener noreferrer">Catálogo · p. '+r.page+' '+icon('tab')+'</a></div></div>';
+}
+function note(r,letter,open){
+ const rows=[['Base',r.base],['Destaque',r.accent===r.base?'':r.accent],['Aplicação',r.layout],['Pavimento',r.floor],['Móvel',r.vanity],['Espelho',r.mirror],['Metais',r.metal]].filter(item=>item[1]);
+ const inspect=r.extra?'<button class="btnDetail" data-inspect="'+r.id+'">'+icon('amplify')+'Ver '+detailLabel(r).toLowerCase()+' de perto</button>':'';
+ return '<article data-id="'+r.id+'"><div class="articleHead"><span class="letter">'+letter+'</span><div><div class="upper">'+r.id+' '+choice(r.id)+(r.night?'<span class="nightMark">'+icon('night')+'Noite disponível</span>':'')+'</div><h3>' +esc(r.name)+'</h3></div>'+heart(r.id)+'</div><p>'+esc(r.note)+'</p>'+inspect+'<details'+(open?' open':'')+'><summary>Materiais e pormenores '+icon('down')+'</summary><dl>'+rows.map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>'+r.refs.map(reference).join('')+(r.watch?'<p class="watch"><strong>A confirmar</strong> · '+esc(r.watch)+'</p>':'')+'</details></article>';
+}
+function place(){
+ const pos=Number($('slider').value);
+ $('stage').style.setProperty('--pos',pos+'%');
+ $('slider').setAttribute('aria-valuetext',pos+'% da proposta A e '+(100-pos)+'% da proposta B');
+}
+function setMode(m){
+ mode=m;$('compare').className=mode;
+ all('[data-mode]').forEach(el=>btnState(el,el.dataset.mode===mode));
+ $('hint').textContent=hint[mode];
+ if(m==='slider')center();
+}
+function center(){
+ const ids=pairs[floor];
+ const inBand=(first,last)=>ids.every(id=>Number(id.slice(1))>=first&&Number(id.slice(1))<=last);
+ // Keep the first seam on the changed material in controlled comparisons.
+ const value=extra?50:floor==='T'&&inBand(73,78)?70:floor==='S'&&inBand(79,81)?25:floor==='S'&&inBand(73,76)?64:50;
+ $('slider').value=value;place();
+}
+function update(){
+ const ids=pairs[floor];
+ const open=all('#articles details[open]').map(x=>x.closest('article').dataset.id);
+ const [a,b]=ids.map(id=>db.get(id));
+ if(!matching(a,b)&&extra){extra=false;center()}
+ const bothNight=Boolean(a.night&&b.night);
+ if(!bothNight)night=false;
+ const imgA=picture(a);
+ document.documentElement.style.setProperty('--r',String(imgA.w/imgA.h));
+ document.documentElement.style.setProperty('--grid-r',String(a.w/a.h));
+ $('tabsExtra').hidden=!(matching(a,b)||bothNight);
+ $('nightView').hidden=!bothNight;
+ $('whole').innerHTML=bothNight?icon('sun')+'Dia':'Vista geral';
+ $('detail').hidden=!matching(a,b);
+ if(a.extra)$('detail').textContent=detailLabel(a)+' de perto';
+ btnState($('nightView'),night);btnState($('whole'),!extra&&!night);btnState($('detail'),extra);
+ $('pickA').textContent=a.id;$('pickB').textContent=b.id;
+ all('[data-floor]').forEach(el=>btnState(el,el.dataset.floor===floor));
+ $('total').textContent=favorites.size;
+ $('opinion').hidden=!favorites.size; $('copyFallback').hidden=true;
+ $('articles').innerHTML=note(a,'A',open.includes(a.id))+note(b,'B',open.includes(b.id));
+ for(const [letter,r] of [['A',a],['B',b]]){
+  const img=$('image'+letter);
+  if(img.src!==url(picture(r)))img.src=url(picture(r));
+  img.alt=label(r)+(extra?' · '+detailLabel(r):night?' · Noite':'');
+  $('badge'+letter).innerHTML='<b>'+letter+'</b>'+r.id;
+  $('enlarge'+letter).title='Ampliar '+label(r);
+ }
+ $('pairs').innerHTML=config.pares.filter(p=>p[0][0]===floor).map(p=>'<button class="pair" data-pair="'+p.join('-')+'" aria-pressed="'+p.every(id=>ids.includes(id))+'" title="'+esc(p.map(id=>db.get(id).name).join(' · '))+'">'+p.join(' / ')+'</button>').join('');
+ grid();
+}
+function card(r){
+ const which=pairs[floor].indexOf(r.id);
+ const picks=['A','B'].map((l,i)=>'<button data-pick="'+r.id+'" data-slot="'+i+'" aria-pressed="'+(which===i)+'" aria-label="Usar '+r.id+' em '+l+'">'+l+'</button>').join('');
+ return '<div class="card" data-id="'+r.id+'"><div class="cardView"><button class="thumb" data-open="'+r.id+'" aria-label="Ampliar '+esc(label(r))+'"><img loading="lazy" decoding="async" src="'+url(r)+'" width="'+r.w+'" height="'+r.h+'" alt="'+esc(label(r))+'"></button>'+heart(r.id)+(which>=0?'<span class="badge">'+'AB'[which]+'</span>':'')+'</div><div class="cardfoot"><div><div class="tag upper">'+r.id+choice(r.id)+'</div><h3>'+esc(r.name)+'</h3></div><div class="pick">'+picks+'</div></div></div>';
+}
+function grid(){
+ const subset=items.filter(r=>r.id[0]===floor&&(filter==='all'||(filter==='mine'?favorites:preferred).has(r.id)));
+ $('grid').innerHTML=subset.map(card).join('');
+ $('grid').hidden=!subset.length;
+ $('gridHint').hidden=!subset.length;
+ $('empty').hidden=!!subset.length;
+ $('empty').querySelector('p').textContent=filter==='mine'?'Ainda não tens favoritos neste piso. Usa o coração junto a uma proposta para a guardar.':'Não há propostas preferenciais neste piso.';
+ $('galleryCount').textContent=floors[floor]+' · '+subset.length+(subset.length===1?' proposta':' propostas');
+ $('galleryTitle').textContent=filter==='mine'?'Os meus favoritos':filter==='curated'?'Propostas preferenciais':'Escolhe o teu par';
+ $('curated').hidden=!preferred.size;
+ btnState($('mine'),filter==='mine');btnState($('curated'),filter==='curated');
+}
+function backToPair(){
+ $('compare').scrollIntoView({block:'start'});
+ $('compare').querySelector('[data-mode][aria-pressed=true]').focus({preventScroll:true});
+}
+function changePair(pair,jump=true){
+ pairs[floor]=pair.slice();
+ if(mode==='onlyA'||mode==='onlyB')setMode('slider');
+ center();update();if(jump)backToPair();
+}
+function switchFloor(f){
+ if(f===floor)return;
+ floor=f;extra=false;night=false;center();update();
+}
+function zoom(id,closeup=false,afterDark=false){
+ const r=db.get(id),isExtra=Boolean(r.extra&&closeup),isNight=!!(afterDark&&r.night&&!isExtra);
+ const img=isExtra?r.extra:isNight?r.night:r;
+ const variant=isExtra?' · '+detailLabel(r)+' de dia':isNight?' · Noite':'';
+ $('modalTitle').textContent=label(r)+variant;
+ $('openJpg').href=$('saveJpg').href=$('original').src=url(img);
+ $('original').alt=label(r)+variant;
+ $('original').dataset.id=id;
+ $('original').dataset.zoom=isExtra?'close':isNight?'night':'far';
+ $('zoomNight').hidden=!r.night;
+ $('zoomNight').textContent=isNight?'Ver de dia':'Ver à noite';
+ $('zoomExtra').hidden=!r.extra;
+ if(r.extra)$('zoomExtra').textContent=isExtra?'Vista geral':'Ver '+detailLabel(r).toLowerCase()+(isNight?' de dia':' de perto');
+ $('saveJpg').download=id+(isExtra?'-'+r.extra.zone:isNight?'-noite':'')+'.jpg';
+ $('modalTip').textContent=img.w+' × '+img.h+' px · Toca na imagem para ampliar ou ajustar.';
+ if(!$('zoom').open)$('zoom').showModal();
+ scale(true);
+}
+function activeImage(){
+ const img=$('original'),r=db.get(img.dataset.id);
+ return img.dataset.zoom==='close'?r.extra:img.dataset.zoom==='night'?r.night:r;
+}
+$('zoomExtra').onclick=()=>zoom($('original').dataset.id,$('original').dataset.zoom!=='close');
+$('zoomNight').onclick=()=>zoom($('original').dataset.id,false,$('original').dataset.zoom!=='night');
+$('whole').onclick=()=>{const wasDetail=extra;night=false;extra=false;if(wasDetail)center();update();backToPair()};
+$('nightView').onclick=()=>{const wasDetail=extra;extra=false;night=true;if(wasDetail)center();update();backToPair()};
+$('detail').onclick=()=>{night=false;extra=true;center();update();backToPair()};
+$('go').onclick=backToPair;
+function scale(fit,x=.5,y=.5){
+ const wrap=$('modalPic'),img=$('original'),r=activeImage();
+ wrap.classList.toggle('fitted',fit);
+ $('scale').textContent=fit?'Ampliar':'Ajustar';
+ img.style.width=fit?'100%':Math.max(r.w,Math.min(wrap.clientWidth,wrap.clientHeight*r.w/r.h)*2)+'px';
+ wrap.scrollLeft=wrap.scrollWidth*x-wrap.clientWidth/2;
+ wrap.scrollTop=wrap.scrollHeight*y-wrap.clientHeight/2;
+}
+$('modalPic').addEventListener('click',e=>{
+ const rect=$('modalPic').getBoundingClientRect(),r=activeImage();
+ const w=Math.min(rect.width,rect.height*r.w/r.h),h=w*r.h/r.w;
+ scale(!$('modalPic').classList.contains('fitted'),.5+(e.clientX-rect.x-rect.width/2)/w,.5+(e.clientY-rect.y-rect.height/2)/h);
+});
+$('scale').onclick=()=>scale(!$('modalPic').classList.contains('fitted'));
+$('closeZoom').onclick=()=>$('zoom').close();
+$('slider').oninput=place;
+$('slider').ondblclick=center;
+$('switch').onclick=()=>{pairs[floor].reverse();update()};
+$('browse').onclick=()=>{filter='all';grid()};
+$('saved').onclick=()=>{
+ filter='mine';
+ if(favorites.size&&![...favorites].some(id=>id[0]===floor))switchFloor(floor==='T'?'S':'T');
+ grid();$('gallery').scrollIntoView({block:'start'});
+};
+$('copyChoices').onclick=async()=>{
+ if(!favorites.size)return;
+ const text=['As minhas escolhas para as casas de banho',...['T','S'].map(f=>{
+  const selected=items.filter(it=>it.id[0]===f && favorites.has(it.id));
+  return selected.length?floors[f]+' — '+selected.map(label).join(', '):'';
+ }).filter(Boolean)].join('\n');
+ try{await navigator.clipboard.writeText(text);$('copyFallback').hidden=true;notify('Favoritos copiados')}
+ catch{const box=$('copyFallback');box.value=text;box.hidden=false;box.focus();box.select();notify('Copia o texto selecionado')}
+};
+$('reset').onclick=()=>{filter='all';grid()};
+for(const id of ['curated','mine'])$(id).onclick=()=>{filter=filter===id?'all':id;grid()};
+document.addEventListener('click',e=>{
+ const target=e.target.closest('button');
+ if(!target)return;
+ const d=target.dataset;
+ if(d.floor)switchFloor(d.floor);
+ else if(d.mode)setMode(d.mode);
+ else if(d.pair)changePair(d.pair.split('-'));
+ else if(d.fav)toggleFav(d.fav);
+ else if(d.open)zoom(d.open);
+ else if(d.inspect)zoom(d.inspect,true);
+ else if(d.zoom)zoom(pairs[floor][d.zoom==='A'?0:1],extra,night);
+ else if(d.pick){
+  const pair=pairs[floor].slice(),slot=Number(d.slot);
+  if(d.pick===pair[1-slot])pair.reverse();else pair[slot]=d.pick;
+  const offset=target.getBoundingClientRect().top;
+  changePair(pair,false);
+  const next=document.querySelector('[data-pick="'+d.pick+'"][data-slot="'+slot+'"]');
+  if(next){next.focus({preventScroll:true});window.scrollBy(0,next.getBoundingClientRect().top-offset)}
+ }
+});
+setMode('slider');update();
+</script>
+</body>
+</html>
