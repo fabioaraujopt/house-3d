@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>House / Material Lab</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23173c36%22%2F%3E%3Cpath%20d%3D%22M7%2016%2016%208l9%208v9h-7v-7h-4v7H7z%22%20fill%3D%22%23f3efe7%22%2F%3E%3C%2Fsvg%3E">  <script type="module" crossorigin src="./assets/index-1a22075d55fda5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BLGSKV_k.css">
+</head><body>
+<main id="viewport" aria-label="Interactive model of your house"></main>
+<header><div class="brand">H<span> / </span>M</div><div><strong>House / Material Lab</strong><small>Street levels & material study.</small></div><span class="tag">DESIGN REVIEW</span></header>
+<aside><div class="eyebrow">EXPLORE YOUR HOME</div><h1>Your home.<br>From the street.</h1><p class="intro">Click a surface to try a colour or finish. Changes apply only to that surface’s material.</p>
+<div class="site-note"><strong>Street falls 0.89 m</strong><div class="datum-row"><span>Vehicle entrance<b>47.20 m</b></span><span>Pedestrian entrance<b>46.31 m</b></span></div><p>House floor: 46.35 m · Inside pedestrian gate: 46.33 m</p><details><summary>What is approximate?</summary><p>Entrance levels follow the plans. Road width (6 m), opposite footway (1.2 m), kerbs, planting and transitions are illustrative. Levels are mapped to the existing model’s approximate scale; this is not a surveyed reconstruction.</p></details></div><div class="section"><h2>View</h2><div class="row"><button id="groundPlan">Ground floor plan</button><button id="upperPlan">Upper floor plan</button></div><div class="row"><button id="frontView">Front elevation</button><button id="streetView">From the street</button></div><label class="check"><input type="checkbox" id="levels" checked> Show level markers</label><div class="row"><button id="overview">Overview</button><button id="walk">Walk inside</button></div>
+<div class="row"><button id="kitchenView">Kitchen view</button><button data-room="#quarto-cima">Upper bedroom</button></div>
+<div class="row"><button data-room="#wc-baixo">Ground bathroom</button><button data-room="#wc-cima">Upper bathroom</button></div>
+<div class="row"><button data-room="#duche-baixo">Downstairs shower</button><button data-room="#duche-cima">Upstairs shower</button></div>
+<div class="row"><button data-room="#pavimento" title="Tarkett iD Naturals Click Ultimate 55 · 281032044">Royal Oak floor</button></div>
+<fieldset id="bathroomFinishes" disabled>
+<label for="wcShower">Downstairs shower</label>
+<select id="wcShower">
+<option value="green">Cottage Green</option>
+<option value="light-green">Cottage Light Green</option>
+<option value="sage">Chroma Sage Green · C0814</option>
+<option value="lichen">Chroma Lichen Green · C0813</option>
+</select>
+<label for="wcWalls">Other downstairs walls · 60 × 30 cm</label>
+<select id="wcWalls"><option value="satin">White satin</option><option value="white">Sense White</option><option value="beige">Sense Beige</option><option value="light-grey">Sense Light Grey</option></select>
+<label for="frame0">Downstairs · shower frame</label>
+<select id="frame0">
+<option value="steel">Satin stainless steel</option>
+<option value="black">Matte black</option>
+<option value="bronze">Brushed dark bronze</option>
+<option value="champagne">Brushed champagne</option>
+</select>
+<label for="door0">Downstairs · shower doors</label>
+<select id="door0"><option value="two">2 panes · sliding</option><option value="telescope">3 panes · telescopic</option></select>
+<label for="open0">Opening <output id="gap0">Closed</output></label>
+<input id="open0" aria-label="Downstairs shower opening" type="range" min="0" max="100" step="1" value="0">
+<label for="wcUpper">Upstairs · Channel &amp; Sense</label>
+<select id="wcUpper"><option value="beige">Beige</option><option value="white">White</option><option value="light-grey">Light Grey</option></select>
+<label for="wcPanel">Upstairs · Channel placement</label>
+<select id="wcPanel">
+<option value="standard">Vanity · 1.4 m panel</option>
+<option value="narrow">Vanity · 1 m panel</option>
+<option value="half">Vanity · 1 m panel above basin</option>
+<option value="full">Vanity · full wall</option>
+<option value="back">Shower · window wall</option>
+<option value="l">Shower · window and mixer walls</option>
+<option value="reverse">Shower · window and bidet side</option>
+<option value="u">Shower · all three walls</option>
+<option value="band">Shower · two rows on three walls</option>
+<option value="plain">Plain Sense throughout</option>
+</select>
+<label for="frame1">Upstairs · shower frame</label>
+<select id="frame1">
+<option value="steel">Satin stainless steel</option>
+<option value="black">Matte black</option>
+<option value="bronze">Brushed dark bronze</option>
+<option value="champagne">Brushed champagne</option>
+</select>
+<label for="door1">Upstairs · shower doors</label>
+<select id="door1"><option value="two">2 panes · sliding</option><option value="central">4 panes · central opening</option></select>
+<label for="open1">Opening <output id="gap1">Closed</output></label>
+<input id="open1" aria-label="Upstairs shower opening" type="range" min="0" max="100" step="1" value="0">
+<p class="hint">Clear openings are approximate. Final gaps depend on the chosen tracks and fittings.</p>
+</fieldset>
+<p class="hint">Orbit: drag · Zoom: scroll · Pan: right-drag<br>Arrows or WASD to walk · Drag to look · Q/E down/up · Esc exit</p><label for="eye">Eye height <output id="eyeValue">1.65</output> m</label><input id="eye" type="range" min="0.5" max="2.2" value="1.65" step="0.05"><label class="check"><input type="checkbox" id="extendTable" disabled> Extend dining table to 196 cm</label><label class="check"><input type="checkbox" id="cut"> Cut away upper geometry</label><input aria-label="Cut height" id="cutHeight" type="range" min="-1" max="4" step="0.05" value="1.1"><p class="hint">Free navigation; walls do not stop movement. Scale is inherited from the project.</p></div>
+<div class="section"><details><summary>Recer Lava — imagem original</summary><img src="./materials/recer-lava-60x120.jpg" alt="Amostra original Recer Lava 120 × 60, fornecida pelo fabricante" style="width:100%;height:auto;margin-top:12px;border-radius:4px"><p class="hint">60 × 120 cm · horizontal. Imagem fornecida pelo fabricante, sem a iluminação 3D. A aparência na fachada varia com a luz.</p></details></div><div class="section"><h2>Selected surface</h2><p id="selection">Choose a surface in the model</p><label for="surface">Or choose from the model</label><select id="surface"><option value="">Select a surface…</option></select><fieldset id="editor" disabled><label for="color">Colour <input type="color" id="color" value="#d5d2c8"></label><label class="check"><input type="checkbox" id="texture" checked> Keep original colour texture</label><div class="swatches"><button type="button" data-color="#e8e4db" aria-label="Chalk" title="Chalk" style="--swatch:#e8e4db"></button><button type="button" data-color="#b9aa94" aria-label="Sand" title="Sand" style="--swatch:#b9aa94"></button><button type="button" data-color="#5b756e" aria-label="Sage" title="Sage" style="--swatch:#5b756e"></button><button type="button" data-color="#408d9b" aria-label="Lagoon" title="Lagoon" style="--swatch:#408d9b"></button><button type="button" data-color="#b9914b" aria-label="Brass colour" title="Brass colour" style="--swatch:#b9914b"></button><button type="button" data-color="#303435" aria-label="Charcoal" title="Charcoal" style="--swatch:#303435"></button></div><label for="roughness">Roughness <output id="roughValue"></output></label><input id="roughness" type="range" min="0" max="1" step="0.01"><label for="metalness">Metallic <output id="metalValue"></output></label><input id="metalness" type="range" min="0" max="1" step="0.01"><button id="resetSurface">Reset this surface</button></fieldset></div>
+<div class="row"><button id="compare">Compare finishes</button><button id="resetAll">Reset all</button></div><div class="row"><button id="save">Save choices</button><button id="restore">Restore saved</button></div><p id="notice" role="status">Choices stay in this browser when saved.</p></aside>
+<div id="status" role="status">Loading your house…</div><div id="crosshair" hidden>+</div><div id="walkHint" hidden>Drag to look · Arrows or WASD to move · Q/E elevation</div><button id="exitWalk" hidden>Exit walk</button></body></html>
